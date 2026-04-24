@@ -1,37 +1,64 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Academic Advisor Chatbot
 
-## Getting Started
+This project is a conversational user interface (CUI) that helps college students choose courses for upcoming semesters. The chatbot provides personalized recommendations based on user input such as academic goals, interests, and requirements.
 
-First, run the development server:
+---
+
+## Live Demo
+https://academic-advisor-chatbot.vercel.app/
+
+## GitHub Repository
+https://github.com/charmi-koppolu/academic-advisor-chatbot
+
+---
+
+## Technologies Used
+- Next.js (React framework)
+- Material UI (MUI) for UI components
+- Groq API (LLaMA 3.1 model)
+- Vercel (deployment)
+- GitHub (version control)
+
+---
+
+## Setup Instructions
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/charmi-koppolu/academic-advisor-chatbot.git
+cd academic-advisor-chatbot
+```
+
+### 2. Install dependencies
+Run the following command to install all required packages:
+
+```bash
+npm install
+```
+
+### 3. Add environment variables
+Create a `.env.local` file and add:
+
+```bash
+GROQ_API_KEY=your_api_key_here
+```
+
+Note: You will need your own Groq API key to run the chatbot locally.
+You can get one from https://console.groq.com/
+
+If you do not have an API key, you can still view the live deployed version here:
+https://academic-advisor-chatbot.vercel.app/
+
+### 4. Run the development server
+Start the application locally by running:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### 5. Open the application
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+Open your browser and go to:
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
-# AI-chatbox
+http://localhost:3000
